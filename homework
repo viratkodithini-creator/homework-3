@@ -1,0 +1,8 @@
+# Taking input from the user
+word = input("Enter the word: ")
+
+# Converting the word to uppercase
+word_upper = word.upper()
+
+# Printing the result
+print("The word in uppercase is:", word_upper)
